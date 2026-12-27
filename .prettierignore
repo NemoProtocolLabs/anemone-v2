@@ -1,0 +1,11 @@
+node_modules
+dist
+**/build
+**/Move.lock
+docs/archive
+docs/source
+docs/screenshots
+test-results
+playwright-report
+package-lock.json
+output/release

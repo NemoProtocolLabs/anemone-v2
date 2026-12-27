@@ -1,0 +1,19 @@
+node_modules/
+dist/
+**/build/
+**/.sui/
+.env*
+!.env.example
+test-results/
+playwright-report/
+.DS_Store
+*.log
+deployments/*.local.json
+!**/Move.lock
+
+# Local product inputs and superseded prototypes stay outside release archives.
+/docs/archive/
+/docs/source/
+/tests/negative-transfer/Move.lock
+/output/release/
+/docs/screenshots/testnet-read-only.png

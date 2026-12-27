@@ -1,0 +1,27 @@
+{
+  "name": "anemone-v2",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "v2:plan": "node --import tsx scripts/v2-plan.ts",
+    "v2:build": "sui move build --path v2",
+    "v2:test": "sui move test --path v2",
+    "v2:localnet": "node --import tsx scripts/test-v2-localnet.ts"
+  },
+  "dependencies": {
+    "@mysten/sui": "3.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "prettier": "3.7.4",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

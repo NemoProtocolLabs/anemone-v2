@@ -1,0 +1,13 @@
+{
+  "strictBps": "5",
+  "flexibleBps": "10",
+  "yieldBps": "1000",
+  "exitBps": "2000",
+  "minimum": "1000000000",
+  "minTerm": "1",
+  "maxTerm": "1460",
+  "bonusTerm": "30",
+  "strictWeight": "12",
+  "flexibleWeight": "10",
+  "capacity": "64"
+}
