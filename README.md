@@ -19,3 +19,7 @@ npm run v2:localnet
 ```
 
 See the [market guide](v2/README.md), [Move core](v2/sources/market.move) and [SDK](sdk/v2.ts).
+
+## License
+
+[MIT License](LICENSE) · Copyright (c) 2026 NemoProtocolLabs
